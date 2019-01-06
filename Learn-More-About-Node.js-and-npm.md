@@ -1,5 +1,7 @@
 # Node.js
 
+https://nodejs.org
+
 As an asynchronous event driven JavaScript runtime, Node is designed to build
 scalable network applications. In the following "hello world" example, many
 connections can be handled concurrently. Upon each connection the callback is
@@ -62,3 +64,14 @@ over your cores.
 [event loop]: https://nodejs.org/en/docs/guides/event-loop-timers-and-nexttick/
 [Event Machine]: https://github.com/eventmachine/eventmachine
 [Twisted]: http://twistedmatrix.com/
+
+# npm
+
+https://www.npmjs.com/
+
+`npm` is the package manager for JavaScript and the world’s largest software registry.
+
+`npm install <package_name>`
+
+Learn more about downloading from npm here: https://docs.npmjs.com/packages-and-modules/getting-packages-from-the-registry
+
